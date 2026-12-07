@@ -1,0 +1,13 @@
+# Streaming Phase Reference Readout
+
+Independent equatorial signs, one phase-aligned token and mandatory immediate guesses. The objective is the probability that the entire word is correct.
+
+- README.md: main results and reader routes.
+- science/model.md: U(1) covariance, cap accounting and success criterion.
+- science/exact-width.md: collective Toeplitz benchmark, causal construction and exact charge-span converse.
+- science/approximate-width.md: matching approximate-width order, charge-cut lower bound and critical same-width limit.
+- science/finite-width.md: exact finite-horizon conic program and attaining instruments.
+- learning/ANCHOR_BRIDGE.md: reference-frame material and how to map it to the proofs.
+- learning/MILESTONES.md: thirty exercises in prerequisite order.
+- references/RELATED_WORK.md: inherited phase-reference results and the present causal resource question.
+- verification/README.md: reproduction instructions and check scope.
