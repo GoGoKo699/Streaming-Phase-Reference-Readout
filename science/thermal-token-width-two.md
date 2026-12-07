@@ -4,11 +4,11 @@ The [causal reduction](thermal-token.md) identifies an interior detector sector 
 
 ## Exact sector formula
 
-The [symbolic verifier](../verification/verify_width2.py) records explicit rational polynomials $`N,D`$ with $`f(1,b,c)=N(S,P,z)/D(S,P,z)`$. It checks the collision contraction and the score using the following identities. If $`A=16\rho`$ and $`B=16\dot\rho`$, the SLD formula is $`f=\mathrm{Tr}[B\,\mathcal L_A^{-1}(B)]/8`$, where $`\mathcal L_A(X)=AX+XA`$. The contraction at $`a=1`$ gives $`\det A=1`$. Hence $`A`$ and the Sylvester map are positive definite. The verifier constructs the reciprocal of $`x+y`$ in the polynomial ring modulo the characteristic equation of $`A`$ in each variable. Inserting the resulting left and right matrix powers gives $`N/D`$ by an exact polynomial identity. The denominator is the product of the six eigenvalue pair sums $`\lambda_i+\lambda_j`$ for $`i<j`$, and is positive.
+The [symbolic verifier](../verification/verify_width2.py) records explicit rational polynomials $`N,D`$ with $`f(1,b,c)=N(S,P,z)/D(S,P,z)`$. It checks the collision contraction and the score using the following identities. If $`A=16\rho`$ and $`B=16\dot\rho`$, the SLD formula is $`f=\mathrm{Tr}[B\,\mathcal L_A^{-1}(B)]/8`$, where $`\mathcal L_A(X)=AX+XA`$. The contraction at $`a=1`$ gives $`\det A=1`$. Hence $`A`$ and the Sylvester map are positive definite. The verifier constructs the reciprocal of $`x+y`$ in the polynomial ring modulo the characteristic equation of $`A`$ in each variable. Inserting the resulting left and right matrix powers gives $`N/D`$ by an exact polynomial identity. The denominator is the product of the six eigenvalue pair sums $`\lambda_i+\lambda_j`$ for $`i\lt j`$, and is positive.
 
 ## Phase maximum
 
-Let $`t=\sqrt P`$ and $`v=S-2t`$. Both are nonnegative, and $`-t\le z\le t`$. Divide $`N(S,P,t)D(S,P,z)-N(S,P,z)D(S,P,t)`$ by $`t-z`$. Substitute $`S=2t+v,\ P=t^2,\ z=t(k-1)/(k+1)`$ and multiply by $`(1+k)^2`$. The verifier confirms that every nonzero coefficient in $`t,v,k`$ is positive. These substitutions cover $`z<t`$ for $`t>0`$, with equality immediate at $`z=t`$. An aligned nonnegative amplitude vector therefore maximizes the score for fixed squared magnitudes.
+Let $`t=\sqrt P`$ and $`v=S-2t`$. Both are nonnegative, and $`-t\le z\le t`$. Divide $`N(S,P,t)D(S,P,z)-N(S,P,z)D(S,P,t)`$ by $`t-z`$. Substitute $`S=2t+v,\ P=t^2,\ z=t(k-1)/(k+1)`$ and multiply by $`(1+k)^2`$. The verifier confirms that every nonzero coefficient in $`t,v,k`$ is positive. These substitutions cover $`z\lt t`$ for $`t\gt0`$, with equality immediate at $`z=t`$. An aligned nonnegative amplitude vector therefore maximizes the score for fixed squared magnitudes.
 
 ## Width-two supporting plane
 
