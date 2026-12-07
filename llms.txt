@@ -11,3 +11,6 @@ Independent equatorial signs, one phase-aligned token and mandatory immediate gu
 - learning/MILESTONES.md: thirty exercises in prerequisite order.
 - references/RELATED_WORK.md: inherited phase-reference results and the present causal resource question.
 - verification/README.md: reproduction instructions and check scope.
+
+- science/thermal-token.md: causal charge-block reduction, benchmarks and sharp two-collision Fisher information at widths 1 and 2 for one aligned token.
+- science/thermal-token-width-two.md and science/thermal-token-width-one.md: exact certificates for the two caps.

@@ -68,3 +68,7 @@ through the [coherent accumulator](../science/exact-width.md).
 The [30 milestones](MILESTONES.md) assemble these steps in order.
 [Related work](../references/RELATED_WORK.md) identifies research ingredients
 used in the comparison.
+
+## Two thermal collisions
+
+For the [joint thermal instance](../science/thermal-token.md), use [§§ II.B–C and IV.A.1](https://arxiv.org/pdf/quant-ph/0610030#page=4) for the common charge twirl and physical phase token. Use [§ VI.A.2](https://arxiv.org/pdf/quant-ph/0610030#page=44) to read the final measurement as a comparison within each total-charge sector. Connect M05–M09 and M25–M26 by reducing a first-slot width-one instrument to two charge windows. Then compare the Fisher information of the original signs with the score that also keeps terminal charge.
