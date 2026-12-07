@@ -382,3 +382,5 @@ proofs and calculations.
 **Application.** Given an input token span and word length, decide which result answers equality, fixed-ratio performance or a finite-width design question.
 
 **Sources.** [Science index](../science/README.md).
+
+**Thermal application.** Use [the two-call calculation](../science/thermal-token.md) to trace how a complete effect decomposition changes when width one splits the middle charge between windows. Compare the full-record result with the binary parity score.

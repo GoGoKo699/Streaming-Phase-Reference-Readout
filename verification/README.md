@@ -20,3 +20,15 @@ For the line $`L=W=\sqrt n`$, the script checks the two ladder eigenvalues that 
 | 1024 | 32 | 0.49709196 | 0.10516632 | 0.11231652 |
 
 Finite checks support the formulas. The comparison against arbitrary covariant adaptive receivers uses the analytic converse.
+
+## Thermal detector with one token
+
+With NumPy and SymPy installed, run the benchmark and the two exact certificates from the repository root.
+
+```sh
+python verification/check_thermal_records.py
+python verification/verify_width2.py
+python verification/verify_thermal_width1.py
+```
+
+The first script checks the scores of the specified instruments and parity measurements. The other two verify the rational sector formula, the exact supporting planes and the stationary root isolation. See the [science account](../science/thermal-token.md).

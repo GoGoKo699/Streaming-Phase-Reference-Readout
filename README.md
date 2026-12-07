@@ -27,6 +27,10 @@ The finite program constructs optimal charge-shift instruments from a binary tre
 - [Exact finite-width optimization](science/finite-width.md)
 - [Relationship to earlier work](references/RELATED_WORK.md)
 
+## Thermal phase recovery with one token
+
+The same charge accounting applies to the two-call detector in [Thermal Output Phase Recovery](https://github.com/GoGoKo699/Thermal-Output-Phase-Recovery). The [joint study](science/thermal-token.md) gives optimal full-record Fisher information of 2.208451840839 at width 1 and exactly 500/219 at width 2 for a fixed two-qubit GHZ probe. A width-one receiver already exceeds the original width-two sign-record benchmark.
+
 ## Learn and reproduce
 
 Read the [reference-frame bridge](learning/ANCHOR_BRIDGE.md) and work through the [30 milestones](learning/MILESTONES.md). The [reproduction guide](verification/README.md) runs finite checks of the batch kernel, charge-cut bound, receiver instruments, and scaling formulas. The [file guide](llms.txt) maps questions to the relevant proofs.
