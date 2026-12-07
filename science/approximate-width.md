@@ -71,7 +71,7 @@ Both factors equal $`1-\pi^2/(4W^2)+O(W^{-3})`$. When $`W\to\infty`$ and $`n/W^2
 
 ```math
 \frac{1}{\sqrt{\pi}}\int_{-1}^{1}(1-|u|)e^{-u^2}\,du
-=\operatorname{erf}(1)-\frac{1-e^{-1}}{\sqrt{\pi}}.
+=\mathrm{erf}(1)-\frac{1-e^{-1}}{\sqrt{\pi}}.
 ```
 
 It gives the limiting lower bound **0.48606496** on optimal batch success. These limits use identical token widths and the same success criterion. The full asymptotic curve for arbitrary unequal fixed ratios of $`L`$ and $`W`$ to $`\sqrt n`$ remains open. The [finite-width program](finite-width.md) supplies exact finite instances of that comparison.
