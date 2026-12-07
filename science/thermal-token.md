@@ -9,7 +9,7 @@ A fixed two-call phase-estimation experiment gives a charge-span separation for 
 | Width 1, hard first cut and both streaming signs | 1.870784955640 |
 | Width 2, both signs and terminal charge | 2.090510265057 |
 | Width 1, hard first cut, both signs and terminal charge | 2.033350370624 |
-| Width 1, first cut with sector flag and optimized final detector | 4353/2044 |
+| Width 1, first charge-window projection and optimized final detector | 4353/2044 |
 | Optimal width 1 | 2.208451840839 |
 | Optimal width 2 | 500/219 |
 
