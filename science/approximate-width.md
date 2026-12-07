@@ -41,7 +41,7 @@ This is the law of the difference of two independent fair $`r`$-step Bernoulli w
 
 One can likewise keep all cuts and use the full lazy difference walk killed on leaving $`[-W,W]`$. Its bridge mass bounds the entire streaming kernel, even with arbitrary adaptive transcript-dependent charge spectra.
 
-For $`\sqrt n\le W\le n/8`$, restrict the deleted terms to $`W< v\le W+\lfloor\sqrt n\rfloor`$. Stirling bounds give $`p_r(u)\ge c r^{-1/2}\exp(-C u^2/r)`$ for $`|u|\le r/2`$, and $`p_n(d)\le C n^{-1/2}`$. For large enough $`n`$, the two binomial terms are in this range because $`|d|\le b\sqrt n`$. The conditional deleted mass, uniformly in the token levels, is at least
+For $`\sqrt n\le W\le n/8`$, restrict the deleted terms to $`W\lt v\le W+\lfloor\sqrt n\rfloor`$. Stirling bounds give $`p_r(u)\ge c r^{-1/2}\exp(-C u^2/r)`$ for $`|u|\le r/2`$, and $`p_n(d)\le C n^{-1/2}`$. For large enough $`n`$, the two binomial terms are in this range because $`|d|\le b\sqrt n`$. The conditional deleted mass, uniformly in the token levels, is at least
 
 ```math
 c_b\,\exp(-C_bW^2/n).
