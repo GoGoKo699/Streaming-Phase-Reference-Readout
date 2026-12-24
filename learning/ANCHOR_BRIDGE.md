@@ -69,6 +69,19 @@ The [30 milestones](MILESTONES.md) assemble these steps in order.
 [Related work](../references/RELATED_WORK.md) identifies research ingredients
 used in the comparison.
 
+## From the phase average to a reliability estimate
+
+The shared phase average in §§ II.B–C is the reason to count **two paths**. For a token in charge zero, the binary basis paths 010 and 100 both end at charge one. They can interfere even though their charges differ after the first signal. A record revealing which path was taken can reduce the joint score. An end-to-end calculation must account for what that record reveals at intermediate times.
+
+The following steps extend the reference-frame discussion to a complete word.
+
+1. **Compute a fractional loss.** In the two-sign example above, removing one memory level costs $`3/8-1/4=1/8`$ in absolute probability. Relative to the joint score this is one third. In [the reliability law](../science/reliability.md) the relative convention matters because the joint score can itself vanish.
+2. **Follow a pair.** Draw one charge path forward and the other backwards from their matching endpoint. After subtracting the average drift and doubling the displacement, the steps are plus or minus one. Reflecting this walk at a wall counts the pairs that can be affected by overflow.
+3. **Measure what the record reveals.** Replace each branch probability by its square root. The resulting vectors have length one. Identical branch distributions give inner product one, and disjoint distributions give zero. A path of neighboring charges must cover this distance even when no single neighboring pair is perfectly distinguishable.
+4. **Remove just one level.** Two overlapping charge intervals suffice at the last cut. Their square-root probabilities form the sine and cosine of an angle. The [two-window calculation](../science/last-level.md) explains why the optimal angle can vary at small sizes, and why the two ends set the leading loss at large sizes.
+
+M24–M30 connect this reasoning to the finite receiver. The repeated-use examples in § VI.B.2 motivate the task. The word deficit, weighted cut and final-angle optimization are derived here.
+
 ## Two thermal collisions
 
 For the [joint thermal instance](../science/thermal-token.md), use [§§ II.B–C](https://arxiv.org/pdf/quant-ph/0610030#page=4) for the common charge twirl and [§ IV.A.1](https://arxiv.org/pdf/quant-ph/0610030#page=21) for the physical phase token. Use [§ VI.A.2](https://arxiv.org/pdf/quant-ph/0610030#page=44) to read the final measurement as a comparison within each total-charge sector. Connect M05–M09 and M25–M26 by reducing a first-slot width-one instrument to two charge windows. Then compare the Fisher information of the original signs with the score that also keeps terminal charge.

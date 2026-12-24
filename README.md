@@ -2,13 +2,25 @@
 
 How much charge range must a receiver retain to read a word one bit at a time? A source encodes independent uniform bits in equatorial qubits and supplies one phase-aligned reference token. The phase is unknown. The receiver must give each answer before the next qubit arrives, and a trial succeeds only when every answer is right.
 
-For a token of charge span $`L`$ and at least two bits, the exact threshold for matching the best simultaneous measurement is
+Optimize the token within charge span $`L`$. For a word of $`n\ge2`$ bits, the exact threshold for matching the best simultaneous measurement is
 
 ```math
 W_{\mathrm{exact}}=L+n-1.
 ```
 
 Here $`W`$ is the peak charge span of all quantum systems retained between arrivals. Arbitrary charge degeneracy and neutral classical feedback are allowed. A number-preserving binary instrument attains the threshold by reporting the sign and retaining the coherent charge sum.
+
+## Almost matching the joint measurement
+
+How many charge levels does the receiver need as the tolerance shrinks? Let the allowed **relative** loss from the joint score be $`e^{-a}`$. When $`L=O(\sqrt n)`$, $`a\to\infty`$ and $`a=o(n)`$, the minimum retained span obeys
+
+```math
+W_a\sim\sqrt{na}.
+```
+
+For example, losing at most one part in $`n`$ requires span asymptotic to $`\sqrt{n\ln n}`$. The [reliability law](science/reliability.md) gives a sharper formula including the initial span and covers exponentially small tolerances. The asymptotic statement requires decreasing tolerance. For fixed word length and tolerance the [finite program](science/finite-width.md) gives the exact comparison.
+
+To attain the exponential rate, center the optimal joint token in a larger ladder. At each arrival read the sign within each sector while preserving coherence across the retained charges. Remove one unit of charge every second slot to keep the accumulated charge centered. Give an answer even on overflow. For an initial span of order at most the square root of the word length and a retained span growing faster than that scale, no feedback strategy improves the leading exponent below the exact threshold. At **one level below exact equality**, splitting the middle charges between two overlapping windows gives the [leading loss including its coefficient](science/last-level.md).
 
 | Question | Established result |
 | --- | --- |
@@ -24,6 +36,8 @@ The finite program constructs optimal charge-shift instruments from a binary tre
 - [Receiver model and resource accounting](science/model.md)
 - [Batch benchmark and exact streaming threshold](science/exact-width.md)
 - [Approximate width and the critical whole-word gap](science/approximate-width.md)
+- [Sharp reliability exponent and required span](science/reliability.md)
+- [The price of the last charge level](science/last-level.md)
 - [Exact finite-width optimization](science/finite-width.md)
 - [Relationship to earlier work](references/RELATED_WORK.md)
 
@@ -33,4 +47,4 @@ The same charge accounting applies to the two-call detector in [Thermal Output P
 
 ## Learn and reproduce
 
-Read the [reference-frame bridge](learning/ANCHOR_BRIDGE.md) and work through the [30 milestones](learning/MILESTONES.md). The [reproduction guide](verification/README.md) runs finite checks of the batch kernel, charge-cut bound, receiver instruments, and scaling formulas. The [file guide](llms.txt) maps questions to the relevant proofs.
+Read the [reference-frame bridge](learning/ANCHOR_BRIDGE.md) and work through the [30 milestones](learning/MILESTONES.md). The [reproduction guide](verification/README.md) runs finite checks of the batch kernel, charge-cut bound, receiver instruments, reflected walks, and the last-level formula. The [file guide](llms.txt) maps questions to the relevant proofs.

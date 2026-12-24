@@ -23,9 +23,9 @@ additionally uses equality of the joint benchmark.
 
 ## Repeated sign measurements
 
-Bartlett, Rudolph, Spekkens and Turner, § 3, study the same binary
+Bartlett, Rudolph, Spekkens and Turner study the same binary
 superpositions of the vacuum and one-particle basis states, using an
-oscillator as a phase reference. Their longevity analysis tracks the average
+oscillator as a phase reference (Section IV in the open manuscript). Their longevity analysis tracks the average
 success of a later measurement after earlier measurements, with a specified
 update. That quantity addresses marginal accuracy. The streaming objective here
 is the probability of a complete correct record, optimized over covariant
@@ -56,10 +56,15 @@ the word ensemble and uses the equality conditions to analyze mandatory
 decisions between signal arrivals.
 [Qian and Gagatsos, arXiv:2606.18169v1 (2026)](https://arxiv.org/abs/2606.18169v1)
 
+## What the reliability comparison adds
+
+The [reliability law](../science/reliability.md) compares the **fraction of the batch score lost** when a receiver must announce each independent sign before receiving the next one. The shift polynomial gives the joint benchmark. Its expansion pairs two paths ending at the same total charge. The classical reflection principle, derived in the proof, then bounds the loss of one fixed schedule. For the converse, preserving charge differences at a cut rules out some pairs. The proof also quantifies the partial loss of interference between nearby charges. Comparing the conditional transcript distributions by their square-root overlap supplies that bound. It gives an optimal exponent even under arbitrary classical feedback. The [last-level calculation](../science/last-level.md) optimizes the two possible windows at the last cut and recovers an explicit leading coefficient.
+
 ## Related receiver contracts
 
 | Project | Contract |
 |---|---|
+| [Quantum Phase Reference Lifetime](https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/1670a49127a02e03c9bc02a68f5271772afff57c/science/model.md) | The same independent signs and immediate answers with a fixed marginal accuracy for each bit. Paths with earlier wrong answers continue to matter for later marginal scores. |
 | [Quantum Heralded Phase Reference](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference) | Two copies of each sign, conclusive or abstention output, and exact return of the reference on conclusive outcomes at shared phase. Its repeated-use account includes a persistent phase offset. |
 | [Finite Phase Reference Tradeoff](https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff) | Repeated copies of one sign and one joint decision, with optional abstention and reference-return constraints. |
 | [Quantum Coherence Reuse](https://github.com/GoGoKo699/Quantum-Coherence-Reuse) | Prepare known coherent outputs and return the reference approximately. The resource is initial mean energy and the comparison uses joint output-state error. |
