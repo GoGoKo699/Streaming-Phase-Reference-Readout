@@ -5,9 +5,11 @@
 | What is supplied, what persists between arrivals, and what counts as success? | [Model](model.md) |
 | How is the unrestricted batch measurement optimized? | [Batch optimum and exact span](exact-width.md) |
 | How does a hard charge cap affect approximate performance? | [Approximate width](approximate-width.md) |
+| How much span buys a specified vanishing relative deficit? | [Reliability law and receiver](reliability.md) |
+| What happens one level below exact equality? | [Two-window optimization and boundary loss](last-level.md) |
 | How can an optimal finite causal receiver be computed? | [Finite-width optimization](finite-width.md) |
 
-The exact threshold, asymptotic scale, and finite optimization are complementary. The first determines when the entire batch optimum can be attained. The second quantifies the cap needed for a tolerable probability loss. The third gives the exact value for a stated finite instance, at exponential computational cost in the word length.
+Start with the collective benchmark to see which basis histories can interfere. The approximate-width proof controls the cost of losing some of those terms. The reliability calculation weighs how often histories can meet again after a cut. At the last cut this reduces to a finite angle optimization. For other finite widths the full recursion allows feedback and has exponential size in the word length.
 
 ## A correlated bath-output instance
 

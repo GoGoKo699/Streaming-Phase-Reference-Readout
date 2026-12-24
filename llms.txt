@@ -6,11 +6,12 @@ Independent equatorial signs, one phase-aligned token and mandatory immediate gu
 - science/model.md: U(1) covariance, cap accounting and success criterion.
 - science/exact-width.md: collective Toeplitz benchmark, causal construction and exact charge-span converse.
 - science/approximate-width.md: matching approximate-width order, charge-cut lower bound and critical same-width limit.
+- science/reliability.md: optimal relative-loss exponent, inversion to the required span, centered receiver, reflected paths and weighted transcript bound. Assumes initial span at most of order sqrt(n) and retained span growing faster than sqrt(n), below equality.
+- science/last-level.md: exact two-window angle problem for a fixed token when one retained charge level is missing, and the leading optimized loss.
 - science/finite-width.md: exact finite-horizon conic program and attaining instruments.
 - learning/ANCHOR_BRIDGE.md: reference-frame material and how to map it to the proofs.
 - learning/MILESTONES.md: thirty exercises in prerequisite order.
 - references/RELATED_WORK.md: inherited phase-reference results and the present causal resource question.
-- verification/README.md: reproduction instructions and check scope.
-
+- verification/README.md: reproduction instructions and check scope, including verification/check_reliability.py.
 - science/thermal-token.md: causal charge-block reduction, benchmarks and sharp two-collision Fisher information at widths 1 and 2 for one aligned token.
 - science/thermal-token-width-two.md and science/thermal-token-width-one.md: exact certificates for the two caps.

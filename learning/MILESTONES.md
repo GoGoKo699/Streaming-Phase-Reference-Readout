@@ -1,9 +1,9 @@
 # Project understanding map
 
 These 30 milestones take the reader from a two-charge pulse to the optimal
-finite-width streaming receiver. The first 12 establish the physical model,
+finite-width streaming receiver and the charge range required for high accuracy. The first 12 establish the physical model,
 score and causal cut. The remaining 18 develop the joint benchmark, the
-exact and approximate streaming laws, and the finite optimization. Each
+exact and approximate streaming laws, the finite optimization and the loss from one missing level. Each
 application is a way to connect its target to the next proof step.
 
 The [educational bridge](ANCHOR_BRIDGE.md) maps the verified review sections
@@ -17,7 +17,8 @@ proofs and calculations.
 | Background | [M09](#m09-charge-shift-branches)–[M12](#m12-the-complete-operational-comparison) | Kraus offsets, sign symmetry and the complete model |
 | Innovation | [M13](#m13-counting-basis-words-by-charge)–[M19](#m19-a-streaming-receiver-attaining-equality) | The collective benchmark and the exact streaming threshold |
 | Innovation | [M20](#m20-a-single-guess-span-bound)–[M24](#m24-the-charge-cut-penalty) | Complete-word bounds and approximation |
-| Innovation | [M25](#m25-a-finite-correct-branch-state)–[M30](#m30-the-complete-resource-picture) | Finite optimization, verification and synthesis |
+| Innovation | [M25](#m25-a-finite-correct-branch-state)–[M26](#m26-the-finite-bellman-recursion) | Finite optimization and feedback |
+| Innovation | [M27](#m27-meeting-paths-and-reflection)–[M30](#m30-the-complete-resource-picture) | Reliability, one missing level, checks and synthesis |
 
 ## Background and preliminaries
 
@@ -101,7 +102,7 @@ proofs and calculations.
 
 **Prerequisites.** [M01](#m01-one-sign-in-one-pulse), [M06](#m06-inference-inside-one-sector).
 
-**Application.** Construct two two-guess error distributions with the same individual success probabilities and different all-right probabilities.
+**Application.** Construct two two-guess error distributions with the same individual success probabilities and different all-right probabilities. Explain why a test of individual bits cannot distinguish these error distributions.
 
 **Sources.** [Operating model](../science/model.md).
 
@@ -161,7 +162,7 @@ proofs and calculations.
 
 **Prerequisites.** [M04](#m04-averaging-over-phase), [M06](#m06-inference-inside-one-sector), [M07](#m07-word-and-marginal-scoring), [M08](#m08-the-causal-interface), [M11](#m11-classical-relabeling-symmetry).
 
-**Application.** Derive the joint score of three eighths and the width-zero streaming score of one quarter from the two relevant charge sectors and the single-sector memory.
+**Application.** Derive the joint score of three eighths and the width-zero streaming score of one quarter by resolving total charges zero, one and two. Compare the absolute and relative losses.
 
 **Sources.** [Operating model](../science/model.md).
 
@@ -199,7 +200,7 @@ proofs and calculations.
 
 **Prerequisites.** [M10](#m10-optimization-over-reference-profiles), [M13](#m13-counting-basis-words-by-charge), [M14](#m14-the-positive-seed-bound).
 
-**Application.** For two pulses and initial span one, compute the two diagonal entries and the adjacent off-diagonal from the centered binomial coefficients.
+**Application.** For two pulses and initial span one, compute the two diagonal entries and the adjacent off-diagonal from the centered binomial coefficients. Compare a token concentrated at the lower endpoint with the balanced token to see the score cost of changing the profile.
 
 **Sources.** [Exact width and collective benchmark](../science/exact-width.md).
 
@@ -331,56 +332,56 @@ proofs and calculations.
 
 **Prerequisites.** [M08](#m08-the-causal-interface), [M09](#m09-charge-shift-branches), [M25](#m25-a-finite-correct-branch-state).
 
-**Application.** On a two-rung ladder, identify the single shift at each total-charge endpoint and the two choices of shift at the middle total charge.
+**Application.** On a two-rung ladder, identify the unique shift at each endpoint. For two pulses at this width, compare the best split of the middle charge with the best choice of a single shift. Explain how the first recorded shift affects a three-pulse strategy.
 
 **Sources.** [Finite-width optimization](../science/finite-width.md).
 
-### M27 A finite adaptive advantage
+### M27 Meeting paths and reflection
 
-**Central question.** Where does optimizing the split change the answer?
+**Central question.** How does the charge walk determine the loss of the centered receiver?
 
-**Understanding target.** Compare the analytic small-width optimum with a simple fixed shift schedule. Understand that Bellman optimization allows the charge profile and remaining horizon to guide the split.
+**Understanding target.** Pair binary paths with the same final charge before bounding the omitted score. Join one path to the reverse of the other. A reflection at the first wall visit counts pairs that can overflow without adding a factor for the number of possible crossing times.
 
-**Prerequisites.** [M21](#m21-whole-word-upper-bounds), [M22](#m22-alternating-translations), [M25](#m25-a-finite-correct-branch-state), [M26](#m26-the-finite-bellman-recursion).
+**Prerequisites.** [M13](#m13-counting-basis-words-by-charge), [M15](#m15-the-collective-toeplitz-matrix), [M22](#m22-alternating-translations), [M24](#m24-the-charge-cut-penalty).
 
-**Application.** For two pulses and spans both one, evaluate the finite optimum and compare it with the collective value five eighths.
+**Application.** Start both paths at charge zero and use four signals with span one. Draw the joined walk for 1100 and 0011. Locate the two walls in doubled coordinates and explain why adding their hit counts can overestimate the loss.
 
-**Sources.** [Finite-width optimization](../science/finite-width.md).
+**Sources.** [Reflected walk](../science/reliability.md#a-centered-receiver-and-a-reflected-walk), [enumeration](../verification/README.md).
 
-### M28 What the checks establish
+### M28 Weighing a feedback record
 
-**Central question.** Which claims can be checked by finite computations?
+**Central question.** Why can a bound based on neighboring charges detect a much larger missing separation?
 
-**Understanding target.** Relate spectrum and recurrence checks to the exact benchmark and proposed receivers. Identify the proof step that extends each finite check to arbitrary word length or width.
+**Understanding target.** Use the overlap between square roots of conditional transcript distributions to bound interference. A sequence of nearby charges must connect orthogonal end vectors. Averaging the squared steps over bins keeps enough signal weight to recover the exponent even for slowly increasing spans. Moving the initial token away from its optimal shape also costs score.
 
-**Prerequisites.** [M15](#m15-the-collective-toeplitz-matrix), [M18](#m18-connecting-adjacent-prefix-charges), [M23](#m23-a-fixed-ratio-separation), [M26](#m26-the-finite-bellman-recursion), [M27](#m27-a-finite-adaptive-advantage).
+**Prerequisites.** [M15](#m15-the-collective-toeplitz-matrix), [M17](#m17-the-charge-offset-refinement), [M18](#m18-connecting-adjacent-prefix-charges), [M27](#m27-meeting-paths-and-reflection).
 
-**Application.** Select a finite case and say what a computed mismatch would falsify about the formula or implementation.
+**Application.** For three consecutive vectors with orthogonal ends, use Cauchy–Schwarz to bound the sum of the two squared distances. Repeat for a path with many steps. Explain why the bins are centered on the mean of the entire prefix charge interval, including the token.
 
-**Sources.** [Reproducible checks](../verification/README.md).
+**Sources.** [Token stability and weighted cuts](../science/reliability.md), [bridge](ANCHOR_BRIDGE.md).
 
-### M29 The closest comparisons
+### M29 One missing charge level
 
-**Central question.** Which previous results provide ingredients and which contracts differ?
+**Central question.** Which part of the token determines the loss nearest exact equality?
 
-**Understanding target.** Connect bounded-reference longevity to marginal accuracy, coherent reservoir reuse to joint scoring, and mode preservation to the charge-cut obstruction. Place the inherited Toeplitz optimization in the joint benchmark.
+**Understanding target.** Encode the two possible charge windows by an angle at each total charge. Neighboring angle differences reduce coherence. The small products of amplitudes at the ends let the receiver change the split there at the least cost.
 
-**Prerequisites.** [M12](#m12-the-complete-operational-comparison), [M15](#m15-the-collective-toeplitz-matrix), [M23](#m23-a-fixed-ratio-separation), [M24](#m24-the-charge-cut-penalty).
+**Prerequisites.** [M19](#m19-a-streaming-receiver-attaining-equality), [M26](#m26-the-finite-bellman-recursion), [M28](#m28-weighing-a-feedback-record).
 
-**Application.** Explain why an estimate of the average success of the next pulse leaves the whole-word success under a mandatory reporting schedule undetermined.
+**Application.** At three signals and initial span one, compute the three edge weights. Compare the balanced interior choice with the exact minimizing angles. Check the predicted score against the explicit probabilities of all eight reported words for each input.
 
-**Sources.** [Related work](../references/RELATED_WORK.md), [anchor bridge](ANCHOR_BRIDGE.md).
+**Sources.** [Boundary optimization](../science/last-level.md), [receiver checks](../verification/README.md).
 
 ### M30 The complete resource picture
 
-**Central question.** How do the exact, approximate and finite-width results fit together?
+**Central question.** How does a requested accuracy translate into a charge budget?
 
-**Understanding target.** Explain why exact joint performance forces a linear retained charge interval, why approximate attainment can need much less, and how the finite recursion optimizes a receiver under a chosen cap.
+**Understanding target.** Distinguish exact attainment, a fixed ratio of width to the square root of length, a shrinking relative tolerance and finite numerical optimization. Relate the inherited joint polynomial and phase-reference framework to the mandatory immediate decisions. Explain why allowing unlimited neutral records leaves the reliability exponent unchanged.
 
-**Prerequisites.** [M18](#m18-connecting-adjacent-prefix-charges), [M19](#m19-a-streaming-receiver-attaining-equality), [M23](#m23-a-fixed-ratio-separation), [M24](#m24-the-charge-cut-penalty), [M26](#m26-the-finite-bellman-recursion), [M29](#m29-the-closest-comparisons).
+**Prerequisites.** [M19](#m19-a-streaming-receiver-attaining-equality), [M23](#m23-a-fixed-ratio-separation), [M26](#m26-the-finite-bellman-recursion), [M28](#m28-weighing-a-feedback-record), [M29](#m29-one-missing-charge-level).
 
-**Application.** Given an input token span and word length, decide which result answers equality, fixed-ratio performance or a finite-width design question.
+**Application.** With initial span of order the square root of the length, compare the span for relative loss one over the length, the span for exact equality, and the cost of removing one level from the latter. Identify an unequal-width regime where the exact limiting score remains open. Explain why a marginal lifetime bound cannot answer any of these whole-word questions.
 
-**Sources.** [Science index](../science/README.md).
+**Sources.** [Science index](../science/README.md), [target inversion](../science/reliability.md#designing-for-a-target), [related work](../references/RELATED_WORK.md).
 
 **Thermal application.** Use [the two-call calculation](../science/thermal-token.md) to trace how a complete effect decomposition changes when width one splits the middle charge between windows. Compare the full-record result with the binary parity score.
