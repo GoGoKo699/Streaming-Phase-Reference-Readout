@@ -14,3 +14,7 @@ Start with the collective benchmark to see which basis histories can interfere. 
 ## A correlated bath-output instance
 
 [Two thermal collisions with one detector token](thermal-token.md) uses the same charge resource and a Fisher-information score. It reduces the two-call causal optimization to final invariant effect budgets and gives sharp values for both caps.
+
+## A zero-error word with terminal return
+
+Start with the [three-copy model and exact recursion](heralded-words.md). [Free smoothing](free-smoothing.md) proves the positive limit. [A finite ladder](cube-root-span.md) attains the sharp order of charge span by controlling the cost of each shift.

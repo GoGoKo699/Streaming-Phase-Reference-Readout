@@ -31,6 +31,14 @@ To attain the exponential rate, center the optimal joint token in a larger ladde
 
 The finite program constructs optimal charge-shift instruments from a binary tree of charge profiles. Its size grows exponentially with the word length. Alternating two fixed charge shifts gives the asymptotically optimal streaming probability when the token already fills the permitted ladder at the diffusive scale.
 
+## Three copies, no wrong labels and a returned token
+
+Can one balanced two-level token support arbitrarily long words? Give the receiver three copies of each sign and let it abstain. A wrong label is forbidden even on an abandoned run. The token has to come back exactly when the whole word succeeds.
+
+**A retained charge span of order $`n^{1/3}`$ is necessary and sufficient for success bounded away from zero.** To reach the positive limiting probability available with unlimited span, the ratio $`W/n^{1/3}`$ must tend to infinity.
+
+[Quantum Heralded Phase Reference](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference) derives the allowed conclusive charge weights and how to recover the token. The [three-copy streaming theorem](science/heralded-words.md) shows how to use that budget over time. The receiver preserves coherence across charges, splits off part of the profile near either end and shifts it inward. The original one-copy reliability law concerns mandatory guesses.
+
 ## Science
 
 - [Receiver model and resource accounting](science/model.md)

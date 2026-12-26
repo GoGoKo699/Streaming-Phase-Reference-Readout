@@ -72,3 +72,7 @@ The [reliability law](../science/reliability.md) compares the **fraction of the 
 The [bibliography](references.bib) lists the external sources above. The
 [science index](../science/README.md) links exact statements, constructions and
 the scope of numerical checks.
+
+## Immediate error-free labels with terminal return
+
+[Quantum Heralded Phase Reference](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/0a4bfece22fe75173778f96b8137d0ca850efa3b/science/terminal-return.md) derives the triple's parity budget and the adjacent-pair return rule. This supplies the local test in the [three-copy word problem](../science/heralded-words.md). The charge windows here must keep future unambiguous tests possible, with a final pure output. The [mistake-budget analysis](https://github.com/GoGoKo699/Quantum-Phase-Reference-Lifetime/blob/81135a0a7dd1d3ab8f8d5d6273c6c5ad1cd177af/science/mistake-budget.md) instead requires single-copy answers and counts errors. Its zero-mistake event permits incorrect announcements on other runs. Neither that event nor the marginal longevity of a degraded reference imposes the branchwise constraints used here.
