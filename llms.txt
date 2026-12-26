@@ -9,6 +9,8 @@ Independent equatorial signs, one phase-aligned token and mandatory immediate gu
 - science/reliability.md: optimal relative-loss exponent, inversion to the required span, centered receiver, reflected paths and weighted transcript bound. Assumes initial span at most of order sqrt(n) and retained span growing faster than sqrt(n), below equality.
 - science/last-level.md: exact two-window angle problem for a fixed token when one retained charge level is missing, and the leading optimized loss.
 - science/finite-width.md: exact finite-horizon conic program and attaining instruments.
+- [Three-copy words](science/heralded-words.md) changes the task to immediate error-free decisions or abstention with exact terminal return. [Free smoothing](science/free-smoothing.md) gives a positive limit and [smooth charge splits](science/cube-root-span.md) give the sharp cube-root span threshold.
+
 - learning/ANCHOR_BRIDGE.md: reference-frame material and how to map it to the proofs.
 - learning/MILESTONES.md: thirty exercises in prerequisite order.
 - references/RELATED_WORK.md: inherited phase-reference results and the present causal resource question.

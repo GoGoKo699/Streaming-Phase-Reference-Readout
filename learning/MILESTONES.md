@@ -336,6 +336,8 @@ proofs and calculations.
 
 **Sources.** [Finite-width optimization](../science/finite-width.md).
 
+**Changing the rule.** In [three-copy readout](../science/heralded-words.md), replace correct-guess weights by twice the smaller parity mass. Check that a terminal edge uses two adjacent sites and that a neutral record can tell the next instrument which profile to use.
+
 ### M27 Meeting paths and reflection
 
 **Central question.** How does the charge walk determine the loss of the centered receiver?
@@ -385,3 +387,5 @@ proofs and calculations.
 **Sources.** [Science index](../science/README.md), [target inversion](../science/reliability.md#designing-for-a-target), [related work](../references/RELATED_WORK.md).
 
 **Thermal application.** Use [the two-call calculation](../science/thermal-token.md) to trace how a complete effect decomposition changes when width one splits the middle charge between windows. Compare the full-record result with the binary parity score.
+
+**Zero-error application.** Compare the one-copy target with the [three-copy word](../science/heralded-words.md). Derive the inverse-cubic loss bound by summing third differences. Use [walk cancellation](../science/free-smoothing.md) to explain summability and [smooth translations](../science/cube-root-span.md) to explain why a finite ladder can last a cubic number of rounds. Distinguish positive success from attaining the unrestricted limit.

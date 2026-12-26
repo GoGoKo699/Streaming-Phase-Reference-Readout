@@ -85,3 +85,7 @@ M24–M30 connect this reasoning to the finite receiver. The repeated-use exampl
 ## Two thermal collisions
 
 For the [joint thermal instance](../science/thermal-token.md), use [§§ II.B–C](https://arxiv.org/pdf/quant-ph/0610030#page=4) for the common charge twirl and [§ IV.A.1](https://arxiv.org/pdf/quant-ph/0610030#page=21) for the physical phase token. Use [§ VI.A.2](https://arxiv.org/pdf/quant-ph/0610030#page=44) to read the final measurement as a comparison within each total-charge sector. Connect M05–M09 and M25–M26 by reducing a first-slot width-one instrument to two charge windows. Then compare the Fisher information of the original signs with the score that also keeps terminal charge.
+
+## A different use of the same charge sectors
+
+Revisit sections II.B–C and IV.A.1 with [three copies per sign](../science/heralded-words.md). Averaging over the one common phase still leaves the even and odd alternatives in the same joint sector. Apply VI.A.2 and VI.B.2 to successive conclusive records. If the detector learned the sector, the next step would lose its phase information. A smooth split records only a shift and leaves a known pure profile on each conclusive history. Its third differences determine what the next announcement costs.

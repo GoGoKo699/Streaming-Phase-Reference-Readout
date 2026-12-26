@@ -58,3 +58,9 @@ python verification/verify_thermal_width1.py
 ```
 
 The first script checks the scores of the specified instruments and parity measurements. The other two verify the rational sector formula, the exact supporting planes and the stationary root isolation. See the [science account](../science/thermal-token.md).
+
+## Three-copy conclusive histories
+
+Run `python verification/check_span.py` with NumPy. The script starts the free recursion at the balanced token and checks mass loss, signed transport, terminal pairing and a control with the two transport kernels exchanged. For a second test it starts from a broad profile to exercise both edges of a span-80 ladder. Twelve steps give 25 live histories with total mass 0.994697207205 before terminal pairing. It checks the support and reconstructs each parent budget from the translated pieces. The broad input tests the split in isolation. The [finite-ladder proof](../science/cube-root-span.md) accounts for preparation from the small token and the many-step estimates.
+
+The [two-sign tests](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference/blob/0a4bfece22fe75173778f96b8137d0ca850efa3b/verification/check_terminal_return.py) check optimality by rational linear programming and verify the ordered three-qubit maps on all four words.
