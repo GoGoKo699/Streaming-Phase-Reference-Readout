@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'f6fae8e7ebbd366dcf8aa24abf83601ba7c635b8'
+      CAPTURE_REVISION: 'b66d3bf1f9a61886bc3cf3c11a7e736058909b1c'
       PROOF_PAGE: 'science/phase-diffusion.md'
     steps:
       - name: Check out validation helper source
