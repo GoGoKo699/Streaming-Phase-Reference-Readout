@@ -18,3 +18,7 @@ Start with the collective benchmark to see which basis histories can interfere. 
 ## A zero-error word with terminal return
 
 Start with the [three-copy model and exact recursion](heralded-words.md). [Free smoothing](free-smoothing.md) proves the positive limit. [A finite ladder](cube-root-span.md) attains the sharp order of charge span by controlling the cost of each shift.
+
+## When the source phase diffuses
+
+Suppose the first signal is aligned to the token and each later phase takes an independent Gaussian step of variance $\kappa$. With initial span comparable to $\sqrt n$ and sufficient memory, the probability of reading every sign stays bounded away from zero exactly when $\kappa n^2$ stays bounded. The immediate receiver still attains the collective score. [Derivation and checks](phase-diffusion.md)

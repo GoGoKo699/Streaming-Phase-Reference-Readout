@@ -39,6 +39,10 @@ Can one balanced two-level token support arbitrarily long words? Give the receiv
 
 [Quantum Heralded Phase Reference](https://github.com/GoGoKo699/Quantum-Heralded-Phase-Reference) derives the allowed conclusive charge weights and how to recover the token. The [three-copy streaming theorem](science/heralded-words.md) shows how to use that budget over time. The receiver preserves coherence across charges, splits off part of the profile near either end and shifts it inward. The original one-copy reliability law concerns mandatory guesses.
 
+## When the source phase diffuses
+
+Suppose the first signal is aligned to the token and each later phase takes an independent Gaussian step of variance $\kappa$. With initial span comparable to $\sqrt n$ and sufficient memory, the probability of reading every sign stays bounded away from zero exactly when $\kappa n^2$ stays bounded. The immediate receiver still attains the collective score. [Derivation and checks](science/phase-diffusion.md)
+
 ## Science
 
 - [Receiver model and resource accounting](science/model.md)
@@ -56,3 +60,7 @@ The same charge accounting applies to the two-call detector in [Thermal Output P
 ## Learn and reproduce
 
 Read the [reference-frame bridge](learning/ANCHOR_BRIDGE.md) and work through the [30 milestones](learning/MILESTONES.md). The [reproduction guide](verification/README.md) runs finite checks of the batch kernel, charge-cut bound, receiver instruments, reflected walks, and the last-level formula. The [file guide](llms.txt) maps questions to the relevant proofs.
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

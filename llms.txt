@@ -17,3 +17,7 @@ Independent equatorial signs, one phase-aligned token and mandatory immediate gu
 - verification/README.md: reproduction instructions and check scope, including verification/check_reliability.py.
 - science/thermal-token.md: causal charge-block reduction, benchmarks and sharp two-collision Fisher information at widths 1 and 2 for one aligned token.
 - science/thermal-token-width-two.md and science/thermal-token-width-one.md: exact certificates for the two caps.
+
+## When the source phase diffuses
+
+[Scientific result](science/phase-diffusion.md) — Suppose the first signal is aligned to the token and each later phase takes an independent Gaussian step of variance $\kappa$. With initial span comparable to $\sqrt n$ and sufficient memory, the probability of reading every sign stays bounded away from zero exactly when $\kappa n^2$ stays bounded. The immediate receiver still attains the collective score. [Numerical check](verification/check_phase_diffusion.py).

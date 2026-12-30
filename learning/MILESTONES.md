@@ -389,3 +389,5 @@ proofs and calculations.
 **Thermal application.** Use [the two-call calculation](../science/thermal-token.md) to trace how a complete effect decomposition changes when width one splits the middle charge between windows. Compare the full-record result with the binary parity score.
 
 **Zero-error application.** Compare the one-copy target with the [three-copy word](../science/heralded-words.md). Derive the inverse-cubic loss bound by summing third differences. Use [walk cancellation](../science/free-smoothing.md) to explain summability and [smooth translations](../science/cube-root-span.md) to explain why a finite ladder can last a cubic number of rounds. Distinguish positive success from attaining the unrestricted limit.
+
+**Further synthesis.** Compute the two-step weights for two histories with equal terminal charge but opposite order of occupations. Locate the phase increment that distinguishes them. Then show why reversing the increments of the conditioned walk controls tightness at the terminal time. [Derivation](../science/phase-diffusion.md)
